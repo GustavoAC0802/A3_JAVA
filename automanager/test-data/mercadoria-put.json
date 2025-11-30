@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "nome": "Filtro de Oleo Premium",
+  "descricao": "Filtro premium importado",
+  "valor": 45.90,
+  "quantidade": 75,
+  "validade": "2026-12-31T00:00:00",
+  "fabricao": "2025-01-01T00:00:00",
+  "cadastro": "2025-11-28T10:00:00"
+}
